@@ -5,6 +5,7 @@ The original illustration set consists of local crops and animation exports of M
 - `color-lab-guide.png` is a 1600 × 1200 screenshot of the actual Color Lab interface, captured locally on 2026-11-02 (Asia/Taipei) for the bilingual guide. It uses an isolated browser and local demonstration authentication responses, with no production account or match data. It shows the palette library, basic controls, seed, advanced-settings entry, color code, COPY / LOAD / SAVE COLOR, and practice board.
 
 - `board`, `tiles-*`, `connection-*`, `score-*`, and `move-*` use the actual game's board and tile renderer. They are controlled demonstration positions, not recordings of another player's private match.
+- `connection-dead.webp` was re-captured on 2026-12-04 (Asia/Taipei) with the same position and framing after the game stopped graying DEAD regions: the tiles keep their white material and only the red boundary edge marks the DEAD exit.
 - The seven tile families include the arrangements and center connections displayed by the in-game deck. Illustrated variants are not deck quantities.
 - Closure samples were checked by the game's scoring logic: 2 / 3 / 4 / 5 / 6 / 7 distinct tiles earn 1 / 2 / 4 / 7 / 10 / 14 points. Number labels are HTML overlays on the original cropped image.
 - `rank-*` uses the current game's CLASSIC badge renderer and effects. The game's public season metadata confirmed `classic-rank-v1` / `CLASSIC` for Season BETA on the capture date. Placement is a separate static status, not a seventh official tier.
